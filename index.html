@@ -2,7 +2,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">\n<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
 <title>ЛАД — мастерская бытовых решений | Томск</title>
 <meta name="description" content="ЛАД — мастера по дому в Томске. Электрика, сантехника, сварка, сборка мебели, ремонт бытовой техники и электроники, 3D-печать деталей. Свой инструмент. Выезд по городу.">
 <style>
@@ -159,12 +160,15 @@
   }
   .person a.ph:hover{opacity:.7}
   .person .hrs{font-size:14px;color:var(--gray)}
-  .person .wa{
-    display:inline-block;margin-top:18px;text-decoration:none;font-size:14px;font-weight:500;
-    color:var(--black);background:#fff;border:1px solid var(--line);
-    padding:9px 20px;border-radius:999px;transition:.2s;
+  .person .msgs{
+    display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px;
   }
-  .person .wa:hover{border-color:var(--black)}
+  .person .msgs .wa{
+    display:inline-block;margin-top:0;text-decoration:none;font-size:14px;font-weight:500;
+    color:var(--black);background:#fff;border:1px solid var(--line);
+    padding:9px 16px;border-radius:999px;transition:.2s;white-space:nowrap;
+  }
+  .person .msgs .wa:hover{border-color:var(--black)}
 
   /* FOOTER */
   footer{
@@ -299,80 +303,80 @@
 <section class="price-section" id="price">
   <div class="wrap">
     <h2>Прайс‑лист</h2>
-    <p class="lead">Цены указаны <b>за работу</b>, материалы — отдельно. Ниже — минимальная стоимость. Точная сумма — после короткого разговора по телефону.</p>
+    <p class="lead">Цены указаны <b>за работу</b>, материалы — отдельно. Ниже — минимальная стоимость. Точная сумма — после короткого разговора по телефону и осмотра.</p>
 
     <div class="pblock">
       <h3>ϟ Электрика</h3>
-      <div class="prow"><span class="nm">Установка розетки (скрытой / наружной)</span><span class="pr">от 200 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка выключателя</span><span class="pr">от 200 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Замена автомата в щитке</span><span class="pr">от 400 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка люстры / светильника</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Прокладка кабеля (открытая / в гофре)</span><span class="pr">от 176 ₽ <small>/ пог. м</small></span></div>
-      <div class="prow"><span class="nm">Штробление стен (кирпич / бетон)</span><span class="pr">от 664 ₽ <small>/ пог. м</small></span></div>
-      <div class="prow"><span class="nm">Поиск и устранение неисправности проводки</span><span class="pr">от 1 200 ₽ <small>/ выезд</small></span></div>
+      <div class="prow"><span class="nm">Установка розетки (скрытой / наружной)</span><span class="pr">от 250 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка выключателя</span><span class="pr">от 250 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Замена автомата в щитке</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка люстры / светильника</span><span class="pr">от 600 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Прокладка кабеля (открытая / в гофре)</span><span class="pr">от 220 ₽ <small>/ пог. м</small></span></div>
+      <div class="prow"><span class="nm">Штробление стен (кирпич / бетон)</span><span class="pr">от 800 ₽ <small>/ пог. м</small></span></div>
+      <div class="prow"><span class="nm">Поиск и устранение неисправности проводки</span><span class="pr">от 1 500 ₽ <small>/ выезд</small></span></div>
     </div>
 
     <div class="pblock">
       <h3>⌁ Сантехника</h3>
-      <div class="prow"><span class="nm">Установка шарового крана</span><span class="pr">от 640 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка смесителя (на готовые коммуникации)</span><span class="pr">от 1 896 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Замена гибкой подводки</span><span class="pr">от 350 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка / замена сифона</span><span class="pr">от 350 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Пайка полипропиленовых труб</span><span class="pr">от 264 ₽ <small>/ место</small></span></div>
-      <div class="prow"><span class="nm">Врезка в трубу водопровода</span><span class="pr">от 2 288 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка радиатора отопления</span><span class="pr">от 2 000 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка шарового крана</span><span class="pr">от 800 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка смесителя (на готовые коммуникации)</span><span class="pr">от 2 300 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Замена гибкой подводки</span><span class="pr">от 450 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка / замена сифона</span><span class="pr">от 450 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Пайка полипропиленовых труб</span><span class="pr">от 330 ₽ <small>/ место</small></span></div>
+      <div class="prow"><span class="nm">Врезка в трубу водопровода</span><span class="pr">от 2 800 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка радиатора отопления</span><span class="pr">от 2 500 ₽ <small>/ шт.</small></span></div>
     </div>
 
     <div class="pblock">
       <h3>◇ Сварочные работы</h3>
-      <div class="prow"><span class="nm">Выезд сварщика по городу</span><span class="pr">от 1 500 ₽</span></div>
-      <div class="prow"><span class="nm">Электродуговая сварка (простой шов / прихватка)</span><span class="pr">от 300–500 ₽</span></div>
-      <div class="prow"><span class="nm">Сварка металлоконструкций на выезде</span><span class="pr">от 2 000–3 000 ₽ <small>/ объект</small></span></div>
-      <div class="prow"><span class="nm">Изготовление и монтаж ворот / калитки</span><span class="pr">от 3 000 ₽ <small>/ работа</small></span></div>
-      <div class="prow"><span class="nm">Сварка мангала, гриля, печи</span><span class="pr">от 1 000–1 500 ₽ <small>/ изделие</small></span></div>
-      <div class="prow"><span class="nm">Усиление балконного ограждения</span><span class="pr">от 1 500 ₽ <small>/ объект</small></span></div>
-      <div class="prow"><span class="nm">Сварка нержавейки / аргон</span><span class="pr">от 1 500–5 000 ₽</span></div>
+      <div class="prow"><span class="nm">Выезд сварщика по городу</span><span class="pr">от 1 800 ₽</span></div>
+      <div class="prow"><span class="nm">Электродуговая сварка (простой шов / прихватка)</span><span class="pr">от 400–600 ₽</span></div>
+      <div class="prow"><span class="nm">Сварка металлоконструкций на выезде</span><span class="pr">от 2 500–3 500 ₽ <small>/ объект</small></span></div>
+      <div class="prow"><span class="nm">Изготовление и монтаж ворот / калитки</span><span class="pr">от 3 500 ₽ <small>/ работа</small></span></div>
+      <div class="prow"><span class="nm">Сварка мангала, гриля, печи</span><span class="pr">от 1 200–1 800 ₽ <small>/ изделие</small></span></div>
+      <div class="prow"><span class="nm">Усиление балконного ограждения</span><span class="pr">от 1 800 ₽ <small>/ объект</small></span></div>
+      <div class="prow"><span class="nm">Сварка нержавейки / аргон</span><span class="pr">от 1 800–5 500 ₽</span></div>
     </div>
 
     <div class="pblock">
       <h3>▤ Мебель и мелкий ремонт</h3>
-      <div class="prow"><span class="nm">Сборка стула / тумбы</span><span class="pr">от 1 440 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Повесить карниз, жалюзи, зеркало, картину</span><span class="pr">от 520–950 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Ремонт мебели (петли, ящики, фурнитура)</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Установка / замена дверной ручки или замка</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Час работы мастера (мелкий ремонт)</span><span class="pr">от 500 ₽ <small>/ час</small></span></div>
+      <div class="prow"><span class="nm">Сборка стула / тумбы</span><span class="pr">от 1 700 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Повесить карниз, жалюзи, зеркало, картину</span><span class="pr">от 600–1 100 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Ремонт мебели (петли, ящики, фурнитура)</span><span class="pr">от 600 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Установка / замена дверной ручки или замка</span><span class="pr">от 600 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Час работы мастера (мелкий ремонт)</span><span class="pr">от 600 ₽ <small>/ час</small></span></div>
     </div>
 
     <div class="pblock">
       <h3>⏚ Ремонт бытовой техники и электроники <span class="tag">несложный</span></h3>
-      <div class="prow"><span class="nm">Диагностика техники на выезде</span><span class="pr">от 500 ₽</span></div>
-      <div class="prow"><span class="nm">Замена шнура питания / вилки / разъёма</span><span class="pr">от 400 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Пайка контактов, разъёмов, платы (простая)</span><span class="pr">от 500 ₽ <small>/ точка</small></span></div>
-      <div class="prow"><span class="nm">Замена кнопки, переключателя, термостата</span><span class="pr">от 600 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Ремонт мелкой бытовой техники (чайник, утюг, фен, миксер)</span><span class="pr">от 700 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Ремонт крупной техники на бытовом уровне (стиральная машина, холодильник — несложное)</span><span class="pr">от 1 200 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Замена подшипников, ремней, щёток в мелкой технике</span><span class="pr">от 900 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Ремонт телевизора / монитора (несложный: блок питания, разъёмы)</span><span class="pr">от 1 500 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Ремонт пультов ДУ, мелкой электроники</span><span class="pr">от 400 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Настройка и подключение техники</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Диагностика техники на выезде</span><span class="pr">от 600 ₽</span></div>
+      <div class="prow"><span class="nm">Замена шнура питания / вилки / разъёма</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Пайка контактов, разъёмов, платы (простая)</span><span class="pr">от 600 ₽ <small>/ точка</small></span></div>
+      <div class="prow"><span class="nm">Замена кнопки, переключателя, термостата</span><span class="pr">от 700 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Ремонт мелкой бытовой техники (чайник, утюг, фен, миксер)</span><span class="pr">от 850 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Ремонт крупной техники на бытовом уровне (стиральная машина, холодильник — несложное)</span><span class="pr">от 1 500 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Замена подшипников, ремней, щёток в мелкой технике</span><span class="pr">от 1 100 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Ремонт телевизора / монитора (несложный: блок питания, разъёмы)</span><span class="pr">от 1 800 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Ремонт пультов ДУ, мелкой электроники</span><span class="pr">от 500 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Настройка и подключение техники</span><span class="pr">от 600 ₽ <small>/ шт.</small></span></div>
     </div>
 
     <div class="pblock">
       <h3>▦ 3D‑печать деталей <span class="tag">по образцу</span></h3>
-      <div class="prow"><span class="nm">3D‑печать небольшой детали (до 50 × 50 × 50 мм)</span><span class="pr">от 300 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">3D‑печать средней детали (до 150 × 150 × 150 мм)</span><span class="pr">от 700 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">3D‑печать крупной детали (свыше 150 мм, по договорённости)</span><span class="pr">от 1 500 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Печать по готовой 3D‑модели (STL)</span><span class="pr">от 300 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Моделирование простой детали по образцу / эскизу</span><span class="pr">от 800 ₽ <small>/ деталь</small></span></div>
-      <div class="prow"><span class="nm">Печать крепежа, ручек, кронштейнов, заглушек, шестерён</span><span class="pr">от 250 ₽ <small>/ шт.</small></span></div>
-      <div class="prow"><span class="nm">Печать партии мелких деталей</span><span class="pr">от 200 ₽ <small>/ шт. при партии</small></span></div>
-      <div class="prow"><span class="nm">Постобработка детали (шлифовка, удаление поддержек)</span><span class="pr">от 150 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">3D‑печать небольшой детали (до 50 × 50 × 50 мм)</span><span class="pr">от 400 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">3D‑печать средней детали (до 150 × 150 × 150 мм)</span><span class="pr">от 850 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">3D‑печать крупной детали (свыше 150 мм, по договорённости)</span><span class="pr">от 1 800 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Печать по готовой 3D‑модели (STL)</span><span class="pr">от 400 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Моделирование простой детали по образцу / эскизу</span><span class="pr">от 1 000 ₽ <small>/ деталь</small></span></div>
+      <div class="prow"><span class="nm">Печать крепежа, ручек, кронштейнов, заглушек, шестерён</span><span class="pr">от 300 ₽ <small>/ шт.</small></span></div>
+      <div class="prow"><span class="nm">Печать партии мелких деталей</span><span class="pr">от 250 ₽ <small>/ шт. при партии</small></span></div>
+      <div class="prow"><span class="nm">Постобработка детали (шлифовка, удаление поддержек)</span><span class="pr">от 200 ₽ <small>/ шт.</small></span></div>
     </div>
 
     <div class="note">
       <b>Важно, чтобы не было сюрпризов:</b>
       <ul>
-        <li>Выезд и диагностика — <b>от 500 ₽</b>, засчитывается в стоимость заказа при согласии на работы.</li>
+        <li>Выезд и диагностика — <b>от 600 ₽</b>, засчитывается в стоимость заказа при согласии на работы.</li>
         <li>Все цены — <b>только за работу</b>. Материалы (трубы, краны, розетки, металл, электроды, пластик, комплектующие) оплачиваются отдельно.</li>
         <li>Указаны <b>минимальные</b> цены. Срочность, выходные и праздники, повышенная сложность — коэффициент <b>+20–50%</b>.</li>
         <li>Сварочные работы и 3D‑печать обсуждаются индивидуально: зависит от объёма, сложности и сроков.</li>
@@ -393,14 +397,22 @@
         <div class="nm">Дмитрий</div>
         <a class="ph" href="tel:+79994956805">+7 999 495-68-05</a>
         <div class="hrs">Ежедневно, 8:00 – 22:00</div>
-        <a class="wa" href="https://wa.me/79994956805" target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <div class="msgs">
+          <a class="wa" href="https://wa.me/79994956805" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="wa" href="https://t.me/+79994956805" target="_blank" rel="noopener">Telegram</a>
+          <a class="wa" href="https://max.ru/+79994956805" target="_blank" rel="noopener">MAX</a>
+        </div>
       </div>
       <div class="person">
         <div class="role">Мастер</div>
         <div class="nm">Георгий</div>
         <a class="ph" href="tel:+79300000147">+7 930 000-01-47</a>
         <div class="hrs">Ежедневно, 8:00 – 22:00</div>
-        <a class="wa" href="https://wa.me/79300000147" target="_blank" rel="noopener">Написать в WhatsApp</a>
+        <div class="msgs">
+          <a class="wa" href="https://wa.me/79300000147" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="wa" href="https://t.me/+79300000147" target="_blank" rel="noopener">Telegram</a>
+          <a class="wa" href="https://max.ru/+79300000147" target="_blank" rel="noopener">MAX</a>
+        </div>
       </div>
     </div>
   </div>
